@@ -1,18 +1,18 @@
 import { bindable, customAttribute, ILogger, INode, IPlatform, resolve } from "aurelia";
 import { ITransitionService, setState } from "@blackcube/aurelia-kit";
 import Prism from "prismjs";
-import "prismjs/components/prism-bash";
-import "prismjs/components/prism-css";
-import "prismjs/components/prism-graphql";
-import "prismjs/components/prism-javascript";
-import "prismjs/components/prism-json";
-import "prismjs/components/prism-markdown";
-import "prismjs/components/prism-markup-templating";
-import "prismjs/components/prism-php";
-import "prismjs/components/prism-scss";
-import "prismjs/components/prism-sql";
-import "prismjs/components/prism-typescript";
-import "prismjs/components/prism-yaml";
+import "prismjs/components/prism-bash.js";
+import "prismjs/components/prism-css.js";
+import "prismjs/components/prism-graphql.js";
+import "prismjs/components/prism-javascript.js";
+import "prismjs/components/prism-json.js";
+import "prismjs/components/prism-markdown.js";
+import "prismjs/components/prism-markup-templating.js";
+import "prismjs/components/prism-php.js";
+import "prismjs/components/prism-scss.js";
+import "prismjs/components/prism-sql.js";
+import "prismjs/components/prism-typescript.js";
+import "prismjs/components/prism-yaml.js";
 
 /**
  * Code block highlighted by Prism: the text of the code element is highlighted with the bound language, and left as

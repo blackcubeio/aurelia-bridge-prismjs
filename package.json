@@ -1,6 +1,6 @@
 {
     "name": "@blackcube/aurelia-bridge-prismjs",
-    "version": "1.0.0-rc1",
+    "version": "1.0.0-rc2",
     "description": "Blackcube Aurelia 2 bridge for Prism: the bleet-prismjs attribute of the code blocks",
     "author": "Philippe Gaultier <philippe@blackcube.io>",
     "license": "BSD-3-Clause",
