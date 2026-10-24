@@ -58,10 +58,22 @@ written in the view):
 | `[data-prismjs=code]` | holds the code: its text is trimmed, highlighted, and is what the copy button copies |
 | `[data-prismjs=copy]` | copies the code to the clipboard on click (optional) |
 
+A SPA binds the code instead of writing it in the markup, and the block is highlighted again each time it changes:
+
+```html
+<figure bleet-prismjs="language: json; code.bind: clientConfigJson">
+    <button type="button" data-prismjs="copy">Copy</button>
+    <pre><code data-prismjs="code"></code></pre>
+</figure>
+```
+
 Behavior:
 
 - On attach, the text of `[data-prismjs=code]` is trimmed and highlighted with the bound language when Prism knows it;
   without that target, nothing happens.
+- With `code` bound, the bound code is the one highlighted — again at each change —, the text of the target is not
+  read: a text node rendered by a binding leaves the DOM with the first highlighting, what it renders later would never
+  show. An unknown language writes the bound code as text, so that it shows.
 - A click on `[data-prismjs=copy]` writes the trimmed code to the clipboard; the bridge gives no feedback, the
   application does if it wants one.
 - The click listener is removed when the attribute detaches.
