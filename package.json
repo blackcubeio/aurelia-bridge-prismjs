@@ -4,6 +4,14 @@
     "description": "Blackcube Aurelia 2 bridge for Prism: the blak-prismjs attribute of the code blocks",
     "author": "Philippe Gaultier <philippe@blackcube.io>",
     "license": "BSD-3-Clause",
+    "homepage": "https://github.com/blackcubeio/aurelia-bridge-prismjs",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/blackcubeio/aurelia-bridge-prismjs.git"
+    },
+    "bugs": {
+        "url": "https://github.com/blackcubeio/aurelia-bridge-prismjs/issues"
+    },
     "type": "module",
     "module": "./dist/index.es.js",
     "types": "./dist/types/index.d.ts",
@@ -14,7 +22,10 @@
         }
     },
     "files": [
-        "dist"
+        "dist",
+        "docs",
+        "llm-doc",
+        "CHANGELOG.md"
     ],
     "devDependencies": {
         "@aurelia/vite-plugin": "^2.0.0-rc.2",

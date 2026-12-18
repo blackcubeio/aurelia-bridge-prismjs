@@ -15,7 +15,7 @@
 | Attribute | `blak-prismjs`, default property `language` (`src/attributes/prismjs.ts:25`) |
 | Bindables | `language: string = ''`, `code: string \| null = null` (`:31-33`) |
 | Languages loaded | bash, css, graphql, javascript, json, markdown, markup (through `markup-templating`), php, scss, sql, typescript, yaml (`:3-14`) |
-| Requires | peers `aurelia` `^2.0.0-rc.2`, `prismjs` `^1.30.0` (`package.json:32-35`) |
+| Requires | peers `aurelia` `^2.0.0-rc.2`, `prismjs` `^1.30.0` (`package.json:43-46`) |
 | Server side | `blackcube/bleet` (`Bleet::prismjs()`): renders the host and its attribute; the targets are written in the view |
 | License | BSD-3-Clause |
 
