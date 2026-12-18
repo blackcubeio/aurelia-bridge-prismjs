@@ -18,12 +18,12 @@ import "prismjs/components/prism-yaml.js";
  * as it is when Prism does not know the language. A click on [data-prismjs=copy] copies the raw code to the
  * clipboard. Both targets are posted by the markup and optional; the bridge sets no class and no state.
  *
- * A SPA binds the code instead (`bleet-prismjs="language: json; code.bind: json"`): the block is highlighted again
+ * A SPA binds the code instead (`blak-prismjs="language: json; code.bind: json"`): the block is highlighted again
  * each time the bound code changes. The text of [data-prismjs=code] is then not read — a text node rendered by a
  * binding leaves the DOM with the first highlighting, what it renders later would never show.
  */
-@customAttribute({ name: 'bleet-prismjs', defaultProperty: 'language' })
-export class BleetPrismjsCustomAttribute {
+@customAttribute({ name: 'blak-prismjs', defaultProperty: 'language' })
+export class BlakPrismjsCustomAttribute {
     private rawCode: string = '';
     private codeElement: HTMLElement | null = null;
     private copyButton: HTMLElement | null = null;
@@ -33,7 +33,7 @@ export class BleetPrismjsCustomAttribute {
     @bindable() public code: string | null = null;
 
     public constructor(
-        private readonly logger: ILogger = resolve(ILogger).scopeTo('bleet-prismjs'),
+        private readonly logger: ILogger = resolve(ILogger).scopeTo('blak-prismjs'),
         private readonly element: HTMLElement = resolve(INode) as HTMLElement,
         private readonly p: IPlatform = resolve(IPlatform),
     ) {

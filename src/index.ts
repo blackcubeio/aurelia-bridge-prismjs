@@ -1,12 +1,12 @@
 import { IContainer, IRegistry } from 'aurelia';
-import { BleetPrismjsCustomAttribute } from './attributes/prismjs';
+import { BlakPrismjsCustomAttribute } from './attributes/prismjs';
 
 export {
-    BleetPrismjsCustomAttribute
+    BlakPrismjsCustomAttribute
 };
 
 export const PrismjsConfiguration = {
     register(container: IContainer) {
-        return container.register(BleetPrismjsCustomAttribute as unknown as IRegistry);
+        return container.register(BlakPrismjsCustomAttribute as unknown as IRegistry);
     }
 };

@@ -1,6 +1,6 @@
 # @blackcube/aurelia-bridge-prismjs
 
-Aurelia 2 bridge for [Prism](https://prismjs.com): the `bleet-prismjs` attribute that highlights a code block and copies
+Aurelia 2 bridge for [Prism](https://prismjs.com): the `blak-prismjs` attribute that highlights a code block and copies
 its code to the clipboard.
 
 The bridge holds behavior only: the markup comes from PHP, the targets from the markup (`data-prismjs`), the token
@@ -40,13 +40,13 @@ example:
 .token.punctuation { color: #374151; }
 ```
 
-## `bleet-prismjs`
+## `blak-prismjs`
 
 Markup rendered by PHP (`blackcube/bleet`: `Bleet::prismjs('php')` gives the attribute of the host, the targets are
 written in the view):
 
 ```html
-<figure bleet-prismjs="php">
+<figure blak-prismjs="php">
     <button type="button" data-prismjs="copy">Copy</button>
     <pre><code data-prismjs="code">&lt;?php echo &#039;Blackcube&#039;;</code></pre>
 </figure>
@@ -61,7 +61,7 @@ written in the view):
 A SPA binds the code instead of writing it in the markup, and the block is highlighted again each time it changes:
 
 ```html
-<figure bleet-prismjs="language: json; code.bind: clientConfigJson">
+<figure blak-prismjs="language: json; code.bind: clientConfigJson">
     <button type="button" data-prismjs="copy">Copy</button>
     <pre><code data-prismjs="code"></code></pre>
 </figure>
