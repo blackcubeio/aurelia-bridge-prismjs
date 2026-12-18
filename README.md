@@ -45,6 +45,13 @@ The text of `[data-prismjs=code]` is highlighted, `[data-prismjs=copy]` copies i
 (`blak-prismjs="language: json; code.bind: source"`), highlighted again at each change. See
 [docs/blak-prismjs.md](docs/blak-prismjs.md).
 
+## Related packages
+
+| Package | |
+|---|---|
+| [`blackcube/bleet`](https://packagist.org/packages/blackcube/bleet) ([GitHub](https://github.com/blackcubeio/bleet)) | PHP: `Bleet::prismjs('php')` gives the attribute of the host; the view writes the targets |
+| [`@blackcube/aurelia-kit`](https://www.npmjs.com/package/@blackcube/aurelia-kit) | the kit of the application: `BlakConfiguration`, the `blak-*` attributes, the channels, the toaster |
+
 ## Tests
 
 `npm test`: Vitest in Chromium (Playwright), the markup of the contract with the real Prism and the real clipboard.
