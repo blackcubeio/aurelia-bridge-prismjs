@@ -49,7 +49,7 @@ The text of `[data-prismjs=code]` is highlighted, `[data-prismjs=copy]` copies i
 
 | Package | |
 |---|---|
-| [`blackcube/bleet`](https://packagist.org/packages/blackcube/bleet) ([GitHub](https://github.com/blackcubeio/bleet)) | PHP: `Bleet::prismjs('php')` gives the attribute of the host; the view writes the targets |
+| [`blackcube/bleet`](https://packagist.org/packages/blackcube/bleet) ([GitHub](https://github.com/blackcubeio/bleet)) | PHP: renders the attribute of the code blocks (`Bleet::prismjs()`), the host of `blak-prismjs` |
 | [`@blackcube/aurelia-kit`](https://www.npmjs.com/package/@blackcube/aurelia-kit) | the kit of the application: `BlakConfiguration`, the `blak-*` attributes, the channels, the toaster |
 
 ## Tests
