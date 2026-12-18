@@ -14,7 +14,7 @@
 npm install @blackcube/aurelia-bridge-prismjs prismjs
 ```
 
-Peers: `aurelia` `^2.0.0-rc.2`, `prismjs` `^1.30.0` (`package.json:32-35`).
+Peers: `aurelia` `^2.0.0-rc.2`, `prismjs` `^1.30.0` (`package.json:43-46`).
 
 ## Configuration
 
